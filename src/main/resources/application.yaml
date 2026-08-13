@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: helpmyguru
+  datasource:
+    url: jdbc:mysql://localhost:3306/activities
+    username: root
+    password: the_big_3
